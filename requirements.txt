@@ -1,0 +1,11 @@
+numpy
+pandas
+pyarrow
+lightgbm
+catboost
+torch
+holidays
+eccodes
+h5py
+cdsapi
+pytest

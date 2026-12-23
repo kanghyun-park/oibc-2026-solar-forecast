@@ -1,0 +1,16 @@
+# 대회 데이터와 여기서 나온 파일은 올리지 않는다
+data/
+external/
+quarantine_eval_period_obs/
+cache/
+out/
+submissions/
+*.parquet
+*.feather
+*.npz
+*.grib*
+# 인증키
+.env
+.*_key
+__pycache__/
+.pytest_cache/
